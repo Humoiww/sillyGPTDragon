@@ -1,0 +1,8 @@
+# Preserve byte-exact source dictionaries, hash snapshots, encodings and Windows scripts.
+* -text
+*.png binary
+*.bin binary
+*.blend binary
+*.gram binary
+*.dat binary
+

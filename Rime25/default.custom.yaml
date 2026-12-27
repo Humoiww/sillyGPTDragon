@@ -1,0 +1,7 @@
+patch:
+  schema_list:
+    - schema: aba_pinyin
+  "menu/page_size": 5
+  "switcher/hotkeys": [Control+grave]
+  "ascii_composer/switch_key/Shift_L": commit_code
+  "ascii_composer/switch_key/Shift_R": commit_code

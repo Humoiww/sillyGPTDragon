@@ -1,0 +1,66 @@
+schema:
+  schema_id: aba_pinyin
+  name: 龙窝拼音
+  version: "34.0"
+  author: [阿巴龙]
+  description: 简体中文 · 全拼、简拼与混拼
+switches:
+  - name: ascii_mode
+    reset: 0
+    states: [中, 英]
+  - name: full_shape
+    states: [半角, 全角]
+  - name: ascii_punct
+    states: [。，, ．，]
+engine:
+  processors:
+    - lua_processor@*aba_keys
+    - ascii_composer
+    - recognizer
+    - key_binder
+    - speller
+    - punctuator
+    - selector
+    - navigator
+    - express_editor
+  segmentors: [ascii_segmentor, matcher, abc_segmentor, punct_segmentor, fallback_segmentor]
+  translators: [punct_translator, table_translator@aba_shortcuts, script_translator]
+  filters: [uniquifier, "lua_filter@*aba_suggest"]
+speller:
+  alphabet: abcdefghijklmnopqrstuvwxyz
+  delimiter: "' "
+  algebra:
+    __patch:
+      - pinyin:/abbreviation
+      - pinyin:/spelling_correction
+aba_shortcuts:
+  dictionary: ""
+  user_dict: aba_shortcuts
+  db_class: stabledb
+  enable_completion: false
+  enable_sentence: false
+  initial_quality: 5
+grammar:
+  language: zh-hans-t-essay-bgw
+translator:
+  contextual_suggestions: true
+  max_homophones: 7
+  max_homographs: 7
+  dictionary: aba_pinyin
+  enable_user_dict: true
+  enable_sentence: true
+  enable_completion: true
+  spelling_hints: 0
+  preedit_format:
+    - xform/([nl])v/$1ü/
+    - xform/([jqxy])v/$1u/
+punctuator:
+  import_preset: default
+key_binder:
+  bindings:
+    __patch:
+      - key_bindings:/paging_with_minus_equal
+      - key_bindings:/paging_with_comma_period
+      - key_bindings:/emacs_editing
+recognizer:
+  import_preset: default

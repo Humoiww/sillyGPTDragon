@@ -1,0 +1,39 @@
+patch:
+  show_notifications: [ascii_mode, full_shape, ascii_punct, simplification]
+  show_notifications_time: 450
+  "style/color_scheme": moon_shell
+  "style/color_scheme_dark": moon_shell
+  "style/horizontal": true
+  "style/inline_preedit": false
+  "style/preedit_type": composition
+  "style/font_face": "Microsoft YaHei UI"
+  "style/font_point": 13
+  "style/label_font_point": 10
+  "style/comment_font_point": 10
+  "style/label_format": "%s."
+  "style/layout/corner_radius": 8
+  "style/layout/round_corner": 6
+  "style/layout/border": 1
+  "style/layout/margin_x": 11
+  "style/layout/margin_y": 9
+  "style/layout/candidate_spacing": 14
+  "style/layout/hilite_padding": 5
+  "style/layout/spacing": 9
+  "style/layout/shadow_radius": 5
+  "style/layout/shadow_offset_y": 2
+  "preset_color_schemes/moon_shell":
+    name: 月贝
+    author: 阿巴龙
+    color_format: abgr
+    back_color: 0xFFFAFC
+    border_color: 0xF1CCD9
+    shadow_color: 0x20462631
+    text_color: 0x763D51
+    candidate_text_color: 0x47242E
+    comment_text_color: 0x808C00
+    label_color: 0x9E7785
+    hilited_text_color: 0xA03B62
+    hilited_back_color: 0xFFFAFC
+    hilited_candidate_back_color: 0xB35375
+    hilited_candidate_text_color: 0xFFFFFF
+    hilited_label_color: 0xFFE7F3

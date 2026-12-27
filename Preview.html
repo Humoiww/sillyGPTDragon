@@ -1,0 +1,13 @@
+<!doctype html><html lang=zh><meta charset=utf-8><title>阿巴龙 · 动作预览</title>
+<style>body{margin:0;background:#181526;color:#f8f2ff;font:15px 'Microsoft YaHei';text-align:center}main{margin:auto;padding:5vh 15px;max-width:530px}h1{letter-spacing:4px;font-size:30px}small{color:#cbb7f7;letter-spacing:5px}section{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}figure{margin:22px 0;background:radial-gradient(ellipse at center,#594b76,#2a2340);border-radius:32px;padding:16px 0 24px;min-width:260px;flex:1}img{width:100%;max-width:365px}button{cursor:pointer;color:inherit;font:inherit;padding:9px 16px;border-radius:50px;background:#362b50;border:1px solid #564371;margin:5px}button.on{background:#decaff;color:#281c44}input{accent-color:#eacfff;width:68%;margin:22px}figcaption{letter-spacing:3px}</style>
+<main><small>ABA  /  MOTION STUDY</small><h1>阿巴龙 · 动作预览</h1><nav></nav><section></section><button id=play>暂停</button><input type=range min=1 max=192 value=1><output>1</output></main>
+<script>
+const q=s=>document.querySelector(s), dirs=['White08'];let f=120,m=5,run=true
+dirs.forEach((d,i)=>q('section').innerHTML+='<figure><img><figcaption>'+['阿巴白龙'][i]+'</figcaption></figure>')
+;['待机','小跑','扑翼','打盹','阿巴阿巴','扒窗攀爬','用力拉扯','抓紧窗沿'].forEach((s,i)=>{let b=document.createElement('button');b.textContent=s;b.onclick=()=>{m=i;f=m*24;paint()};q('nav').append(b)})
+function paint(){document.querySelectorAll('img').forEach((im,i)=>im.src=(f>=120?'White15':dirs[i])+'/'+String(f+1).padStart(4,'0')+'.png');q('input').value=f+1;q('output').value=(f+1)+' / 192';document.querySelectorAll('nav button').forEach((b,i)=>b.className=i===m?'on':'')}
+function toggle(v){run=v;q('#play').textContent=run?'暂停':'播放'}
+q('#play').onclick=()=>toggle(!run);q('input').oninput=e=>{toggle(false);f=e.target.value-1;m=Math.floor(f/24);paint()};paint();setInterval(()=>{if(run){f=24*m+(f+1)%24;paint()}},63)
+</script></html>
+
+

@@ -30,3 +30,12 @@
 .env.*
 **/.codex/
 **/node_modules/
+/Blender/V08/reference.png
+/Installer/cache/
+/Installer/Template/Trial-*/
+/Installer/Template/Pet/Dragon.exe
+/Installer/Template/hashes.json
+/FullPayload.zip
+/.env.*
+*.lnk
+*.blend1

@@ -1,0 +1,5 @@
+$ErrorActionPreference='Stop'
+Set-Location $PSScriptRoot
+$fx="$env:windir/Microsoft.NET/Framework64/v4.0.30319"
+& "$fx/csc.exe" /nologo /target:winexe /optimize+ /out:Dragon.exe "/r:$fx/WPF/PresentationCore.dll" "/r:$fx/WPF/PresentationFramework.dll" "/r:$fx/WPF/WindowsBase.dll" "/r:$fx/System.Xaml.dll" /r:System.Windows.Forms.dll /r:System.Drawing.dll "/r:$fx/WPF/System.Speech.dll" /r:Microsoft.CSharp.dll /r:System.Net.Http.dll /r:System.Web.Extensions.dll /r:System.Security.dll "/r:$fx/WPF/UIAutomationClient.dll" "/r:$fx/WPF/UIAutomationTypes.dll" Pinyin24.cs LexStore27.cs LexPanel27.cs NestInput25.cs Ride31.cs Impact31.cs Den23.cs Bounce22.cs Life21.cs Faint21.cs Nest21.cs Tug21.cs Play20.cs Antics19.cs Render16.cs Dynamics16.cs Motion16.cs Vision.cs Companion.cs SharedMind.cs Dragon.cs Chat.cs CodexSession.cs Care.cs DeskTools.cs Outing.cs Studio.cs Hub.cs Toy.cs WindowPlay.cs Acrobat.cs Brain.cs Director.cs Perception.cs Persona.cs Extra.cs Weather.cs
+if ($LASTEXITCODE) { throw "Build failed" }

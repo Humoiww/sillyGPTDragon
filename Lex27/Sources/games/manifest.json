@@ -1,0 +1,338 @@
+[
+  {
+    "src": "https://raw.githubusercontent.com/WantChane/fcitx5-pinyin-arknights/4b9e596bccdf112135c8c3941b5bac4d53d11cc7/LICENSE",
+    "target": "raw/fcitx5-pinyin-arknights/LICENSE",
+    "hash": "3d7594bdd58adb5c01b56d3872998dff492b3872",
+    "size": 1065
+  },
+  {
+    "src": "https://raw.githubusercontent.com/WantChane/fcitx5-pinyin-arknights/4b9e596bccdf112135c8c3941b5bac4d53d11cc7/README.md",
+    "target": "raw/fcitx5-pinyin-arknights/README.md",
+    "hash": "04a684e6a73b05017c4dccbd118b487c039a0ab6",
+    "size": 31549
+  },
+  {
+    "src": "https://raw.githubusercontent.com/WantChane/fcitx5-pinyin-arknights/4b9e596bccdf112135c8c3941b5bac4d53d11cc7/data/rime_dicts/an_all.dict.yaml",
+    "target": "raw/fcitx5-pinyin-arknights/an_all.dict.yaml",
+    "hash": "1e8aa6899fbe9bfa46b3c34abbe5866178569279",
+    "size": 450279
+  },
+  {
+    "src": "https://raw.githubusercontent.com/xunkong/GenshinWords/aaac69934c0655a133e6eb97b4365ac69f5bbeb7/LICENSE",
+    "target": "raw/GenshinWords/LICENSE",
+    "hash": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+    "size": 35149
+  },
+  {
+    "src": "https://raw.githubusercontent.com/xunkong/GenshinWords/aaac69934c0655a133e6eb97b4365ac69f5bbeb7/README.md",
+    "target": "raw/GenshinWords/README.md",
+    "hash": "b3aa99b59f5273b5f561518f484f33662181a402",
+    "size": 427
+  },
+  {
+    "src": "https://raw.githubusercontent.com/xunkong/GenshinWords/aaac69934c0655a133e6eb97b4365ac69f5bbeb7/words/AchievementExcelConfigData.txt",
+    "target": "raw/GenshinWords/AchievementExcelConfigData.txt",
+    "hash": "9fbf9249c4628b32fb29ccf5bcb17bb5836fdaf5",
+    "size": 20225
+  },
+  {
+    "src": "https://raw.githubusercontent.com/xunkong/GenshinWords/aaac69934c0655a133e6eb97b4365ac69f5bbeb7/words/AchievementGoalExcelConfigData.txt",
+    "target": "raw/GenshinWords/AchievementGoalExcelConfigData.txt",
+    "hash": "d0ac783318f8de33444452ed7d5bb48972df8c07",
+    "size": 1131
+  },
+  {
+    "src": "https://raw.githubusercontent.com/xunkong/GenshinWords/aaac69934c0655a133e6eb97b4365ac69f5bbeb7/words/AnimalDescribeExcelConfigData.txt",
+    "target": "raw/GenshinWords/AnimalDescribeExcelConfigData.txt",
+    "hash": "49af5ed8b82d17bcdd6c7d3eb995a6eb75445ac1",
+    "size": 1758
+  },
+  {
+    "src": "https://raw.githubusercontent.com/xunkong/GenshinWords/aaac69934c0655a133e6eb97b4365ac69f5bbeb7/words/AvatarCostumeExcelConfigData.txt",
+    "target": "raw/GenshinWords/AvatarCostumeExcelConfigData.txt",
+    "hash": "08ff4efe28f474a9756419d38a6060926fc38c0c",
+    "size": 1224
+  },
+  {
+    "src": "https://raw.githubusercontent.com/xunkong/GenshinWords/aaac69934c0655a133e6eb97b4365ac69f5bbeb7/words/AvatarExcelConfigData.txt",
+    "target": "raw/GenshinWords/AvatarExcelConfigData.txt",
+    "hash": "056b58d6a26edfa63305df7163c06d6793e817bc",
+    "size": 695
+  },
+  {
+    "src": "https://raw.githubusercontent.com/xunkong/GenshinWords/aaac69934c0655a133e6eb97b4365ac69f5bbeb7/words/AvatarFlycloakExcelConfigData.txt",
+    "target": "raw/GenshinWords/AvatarFlycloakExcelConfigData.txt",
+    "hash": "22d68081c4cfae52d00c61928c45892bf9505ed8",
+    "size": 211
+  },
+  {
+    "src": "https://raw.githubusercontent.com/xunkong/GenshinWords/aaac69934c0655a133e6eb97b4365ac69f5bbeb7/words/AvatarSkillExcelConfigData.txt",
+    "target": "raw/GenshinWords/AvatarSkillExcelConfigData.txt",
+    "hash": "1e5fcd826920ca83ac03954741efe1d186d7a5ef",
+    "size": 10694
+  },
+  {
+    "src": "https://raw.githubusercontent.com/xunkong/GenshinWords/aaac69934c0655a133e6eb97b4365ac69f5bbeb7/words/AvatarTalentExcelConfigData.txt",
+    "target": "raw/GenshinWords/AvatarTalentExcelConfigData.txt",
+    "hash": "f94e741a5ce0e081742e23ac1b007404cb2e06bc",
+    "size": 7408
+  },
+  {
+    "src": "https://raw.githubusercontent.com/xunkong/GenshinWords/aaac69934c0655a133e6eb97b4365ac69f5bbeb7/words/BattlePassScheduleExcelConfigData.txt",
+    "target": "raw/GenshinWords/BattlePassScheduleExcelConfigData.txt",
+    "hash": "283fb4d87f149890fd0cff0e92c2cd97a335ef5f",
+    "size": 377
+  },
+  {
+    "src": "https://raw.githubusercontent.com/xunkong/GenshinWords/aaac69934c0655a133e6eb97b4365ac69f5bbeb7/words/BookSuitExcelConfigData.txt",
+    "target": "raw/GenshinWords/BookSuitExcelConfigData.txt",
+    "hash": "053fef62d6bd492b944883e1a1ed972775452a3b",
+    "size": 846
+  },
+  {
+    "src": "https://raw.githubusercontent.com/xunkong/GenshinWords/aaac69934c0655a133e6eb97b4365ac69f5bbeb7/words/ChapterExcelConfigData.txt",
+    "target": "raw/GenshinWords/ChapterExcelConfigData.txt",
+    "hash": "5f6e1e3f870601f1b338e930fe2c3a6eb8ff105a",
+    "size": 9475
+  },
+  {
+    "src": "https://raw.githubusercontent.com/xunkong/GenshinWords/aaac69934c0655a133e6eb97b4365ac69f5bbeb7/words/CompoundExcelConfigData.txt",
+    "target": "raw/GenshinWords/CompoundExcelConfigData.txt",
+    "hash": "d05cd5bc8c3b51c76559918fa51c5a6152366e4c",
+    "size": 126
+  },
+  {
+    "src": "https://raw.githubusercontent.com/xunkong/GenshinWords/aaac69934c0655a133e6eb97b4365ac69f5bbeb7/words/CookRecipeExcelConfigData.txt",
+    "target": "raw/GenshinWords/CookRecipeExcelConfigData.txt",
+    "hash": "a0680700334969ebf760de6b290f775545f1edac",
+    "size": 2436
+  },
+  {
+    "src": "https://raw.githubusercontent.com/xunkong/GenshinWords/aaac69934c0655a133e6eb97b4365ac69f5bbeb7/words/DailyTaskExcelConfigData.txt",
+    "target": "raw/GenshinWords/DailyTaskExcelConfigData.txt",
+    "hash": "2f4d63f3596a6e03761a3f95937111b66d257551",
+    "size": 7712
+  },
+  {
+    "src": "https://raw.githubusercontent.com/xunkong/GenshinWords/aaac69934c0655a133e6eb97b4365ac69f5bbeb7/words/FetterInfoExcelConfigData.txt",
+    "target": "raw/GenshinWords/FetterInfoExcelConfigData.txt",
+    "hash": "232b6013dd639a07f68b44cce5c8fae94447fbd8",
+    "size": 2674
+  },
+  {
+    "src": "https://raw.githubusercontent.com/xunkong/GenshinWords/aaac69934c0655a133e6eb97b4365ac69f5bbeb7/words/FungusNameExcelConfigData.txt",
+    "target": "raw/GenshinWords/FungusNameExcelConfigData.txt",
+    "hash": "db8034e8bde1455f30e13c8a31a564145f741b57",
+    "size": 418
+  },
+  {
+    "src": "https://raw.githubusercontent.com/xunkong/GenshinWords/aaac69934c0655a133e6eb97b4365ac69f5bbeb7/words/FurnitureSuiteExcelConfigData.txt",
+    "target": "raw/GenshinWords/FurnitureSuiteExcelConfigData.txt",
+    "hash": "45925fd62d2003caed95e5e3495485105901a79c",
+    "size": 1744
+  },
+  {
+    "src": "https://raw.githubusercontent.com/xunkong/GenshinWords/aaac69934c0655a133e6eb97b4365ac69f5bbeb7/words/HomeWorldAreaComfortExcelConfigData.txt",
+    "target": "raw/GenshinWords/HomeWorldAreaComfortExcelConfigData.txt",
+    "hash": "d42a3bddc075a89176fdf9ab4c906394ad18cf93",
+    "size": 407
+  },
+  {
+    "src": "https://raw.githubusercontent.com/xunkong/GenshinWords/aaac69934c0655a133e6eb97b4365ac69f5bbeb7/words/HomeWorldComfortLevelExcelConfigData.txt",
+    "target": "raw/GenshinWords/HomeWorldComfortLevelExcelConfigData.txt",
+    "hash": "740fa31576d3264419a4a0d81b17a693eb5bc061",
+    "size": 130
+  },
+  {
+    "src": "https://raw.githubusercontent.com/xunkong/GenshinWords/aaac69934c0655a133e6eb97b4365ac69f5bbeb7/words/HomeWorldFurnitureExcelConfigData.txt",
+    "target": "raw/GenshinWords/HomeWorldFurnitureExcelConfigData.txt",
+    "hash": "056f0e1689ef0bb50c115eb23f56c8fe9c126fcc",
+    "size": 34573
+  },
+  {
+    "src": "https://raw.githubusercontent.com/xunkong/GenshinWords/aaac69934c0655a133e6eb97b4365ac69f5bbeb7/words/MaterialCodexExcelConfigData.txt",
+    "target": "raw/GenshinWords/MaterialCodexExcelConfigData.txt",
+    "hash": "486ae2491581c4c580bb7bdab56b7edec513e9bb",
+    "size": 2505
+  },
+  {
+    "src": "https://raw.githubusercontent.com/xunkong/GenshinWords/aaac69934c0655a133e6eb97b4365ac69f5bbeb7/words/MaterialExcelConfigData.txt",
+    "target": "raw/GenshinWords/MaterialExcelConfigData.txt",
+    "hash": "50cd74981ff76a8e70316766a004cd79bcbaebbf",
+    "size": 102728
+  },
+  {
+    "src": "https://raw.githubusercontent.com/xunkong/GenshinWords/aaac69934c0655a133e6eb97b4365ac69f5bbeb7/words/MonsterDescribeExcelConfigData.txt",
+    "target": "raw/GenshinWords/MonsterDescribeExcelConfigData.txt",
+    "hash": "aac50f0ea48960ba0a53b195c18afeda7e709dac",
+    "size": 6286
+  },
+  {
+    "src": "https://raw.githubusercontent.com/xunkong/GenshinWords/aaac69934c0655a133e6eb97b4365ac69f5bbeb7/words/NewActivityEntryConfigData.txt",
+    "target": "raw/GenshinWords/NewActivityEntryConfigData.txt",
+    "hash": "62154363340e150520b68aee90f324d1ff53d4bb",
+    "size": 3197
+  },
+  {
+    "src": "https://raw.githubusercontent.com/xunkong/GenshinWords/aaac69934c0655a133e6eb97b4365ac69f5bbeb7/words/ProudSkillExcelConfigData.txt",
+    "target": "raw/GenshinWords/ProudSkillExcelConfigData.txt",
+    "hash": "ea3b344e89ec9f340e71c3adfc3101befbd9c1ad",
+    "size": 3633
+  },
+  {
+    "src": "https://raw.githubusercontent.com/xunkong/GenshinWords/aaac69934c0655a133e6eb97b4365ac69f5bbeb7/words/ReliquaryExcelConfigData.txt",
+    "target": "raw/GenshinWords/ReliquaryExcelConfigData.txt",
+    "hash": "3c0dded7d45aa42640c39f60262b76ca061fd135",
+    "size": 4386
+  },
+  {
+    "src": "https://raw.githubusercontent.com/xunkong/GenshinWords/aaac69934c0655a133e6eb97b4365ac69f5bbeb7/words/ReputationQuestExcelConfigData.txt",
+    "target": "raw/GenshinWords/ReputationQuestExcelConfigData.txt",
+    "hash": "8f8da842dfbd248079b80e3e80e342a27bca014d",
+    "size": 3425
+  },
+  {
+    "src": "https://raw.githubusercontent.com/xunkong/GenshinWords/aaac69934c0655a133e6eb97b4365ac69f5bbeb7/words/TeamResonanceExcelConfigData.txt",
+    "target": "raw/GenshinWords/TeamResonanceExcelConfigData.txt",
+    "hash": "1f6c092d8a8732b94005acfa36c131530d3b5a6a",
+    "size": 104
+  },
+  {
+    "src": "https://raw.githubusercontent.com/xunkong/GenshinWords/aaac69934c0655a133e6eb97b4365ac69f5bbeb7/words/TowerScheduleExcelConfigData.txt",
+    "target": "raw/GenshinWords/TowerScheduleExcelConfigData.txt",
+    "hash": "c797366eed2cf457d8fec470dca1b649a30ce343",
+    "size": 1010
+  },
+  {
+    "src": "https://raw.githubusercontent.com/xunkong/GenshinWords/aaac69934c0655a133e6eb97b4365ac69f5bbeb7/words/TrialAvatarActivityDataExcelConfigData.txt",
+    "target": "raw/GenshinWords/TrialAvatarActivityDataExcelConfigData.txt",
+    "hash": "42192a269d97cb5054bae45da395d4acc68a0a06",
+    "size": 709
+  },
+  {
+    "src": "https://raw.githubusercontent.com/xunkong/GenshinWords/aaac69934c0655a133e6eb97b4365ac69f5bbeb7/words/TutorialCatalogExcelConfigData.txt",
+    "target": "raw/GenshinWords/TutorialCatalogExcelConfigData.txt",
+    "hash": "92627d222846f7c58e8bf3ffdbec795b0cbe9361",
+    "size": 112
+  },
+  {
+    "src": "https://raw.githubusercontent.com/xunkong/GenshinWords/aaac69934c0655a133e6eb97b4365ac69f5bbeb7/words/ViewCodexExcelConfigData.txt",
+    "target": "raw/GenshinWords/ViewCodexExcelConfigData.txt",
+    "hash": "1da46ba223f836a8cea5391a2a5aeae05bbaa2a6",
+    "size": 2516
+  },
+  {
+    "src": "https://raw.githubusercontent.com/xunkong/GenshinWords/aaac69934c0655a133e6eb97b4365ac69f5bbeb7/words/WeaponExcelConfigData.txt",
+    "target": "raw/GenshinWords/WeaponExcelConfigData.txt",
+    "hash": "7c179ffa0feed4a025fcb564fe378c6ba875a978",
+    "size": 2391
+  },
+  {
+    "src": "https://raw.githubusercontent.com/xunkong/GenshinWords/aaac69934c0655a133e6eb97b4365ac69f5bbeb7/words/WorldAreaConfigData.txt",
+    "target": "raw/GenshinWords/WorldAreaConfigData.txt",
+    "hash": "3b899ae86f36db221d989fda9b3d18782224c17d",
+    "size": 3584
+  },
+  {
+    "src": "https://raw.githubusercontent.com/outloudvi/mw2fcitx/6d59fa86a071b23abe9c12fcb12c46b1ce698422/LICENSE",
+    "target": "raw/mw2fcitx/LICENSE",
+    "hash": "a776a9f600ff4ef8af4c8f744f5180b468864906",
+    "size": 1063
+  },
+  {
+    "src": "https://raw.githubusercontent.com/outloudvi/mw2fcitx/6d59fa86a071b23abe9c12fcb12c46b1ce698422/README.md",
+    "target": "raw/mw2fcitx/README.md",
+    "hash": "0df54abe380c40865a991a6c3159dfc472f84210",
+    "size": 5755
+  },
+  {
+    "src": "https://raw.githubusercontent.com/jilelab/acg-chinese-words/ca967f7692538cad1799e105969bc033acce7d1c/LICENSE",
+    "target": "raw/acg-chinese-words/LICENSE",
+    "hash": "c3ed811c713d0e198645713019c694833032fe39",
+    "size": 1072
+  },
+  {
+    "src": "https://raw.githubusercontent.com/jilelab/acg-chinese-words/ca967f7692538cad1799e105969bc033acce7d1c/README.md",
+    "target": "raw/acg-chinese-words/README.md",
+    "hash": "9d1c0ec9ff934df1991d176383709c37f12cb6d5",
+    "size": 2628
+  },
+  {
+    "src": "https://raw.githubusercontent.com/jilelab/acg-chinese-words/ca967f7692538cad1799e105969bc033acce7d1c/动画.txt",
+    "target": "raw/acg-chinese-words/动画.txt",
+    "hash": "c1c64df5a974c83d3dc4f2f9648350042b46ffc6",
+    "size": 110831
+  },
+  {
+    "src": "https://raw.githubusercontent.com/jilelab/acg-chinese-words/ca967f7692538cad1799e105969bc033acce7d1c/宅舞.txt",
+    "target": "raw/acg-chinese-words/宅舞.txt",
+    "hash": "01ba433400fd3b9f70d362297f2e3b4886739559",
+    "size": 5903
+  },
+  {
+    "src": "https://raw.githubusercontent.com/jilelab/acg-chinese-words/ca967f7692538cad1799e105969bc033acce7d1c/游戏.txt",
+    "target": "raw/acg-chinese-words/游戏.txt",
+    "hash": "2c716ede8b76f49d9db74a9eb34e2d975518ac04",
+    "size": 353941
+  },
+  {
+    "src": "https://raw.githubusercontent.com/jilelab/acg-chinese-words/ca967f7692538cad1799e105969bc033acce7d1c/鬼畜.txt",
+    "target": "raw/acg-chinese-words/鬼畜.txt",
+    "hash": "8fe555005dedc4ce2702b65f71a40b4211022b1c",
+    "size": 12544
+  },
+  {
+    "src": "https://raw.githubusercontent.com/zer4tul/RIME-Extend-Dict/c25819ae1e1139ae3abbc46383b8244408db861e/LICENSE",
+    "target": "raw/RIME-Extend-Dict/LICENSE",
+    "hash": "075e305e03258d6679e3940949a4bc2dab5dafef",
+    "size": 1078
+  },
+  {
+    "src": "https://raw.githubusercontent.com/zer4tul/RIME-Extend-Dict/c25819ae1e1139ae3abbc46383b8244408db861e/README.md",
+    "target": "raw/RIME-Extend-Dict/README.md",
+    "hash": "5729489bcff36cd53d4fa7faa496db56ab003aaa",
+    "size": 89
+  },
+  {
+    "src": "https://raw.githubusercontent.com/zer4tul/RIME-Extend-Dict/c25819ae1e1139ae3abbc46383b8244408db861e/luna_pinyin.extended/luna_pinyin.anime.dict.yaml",
+    "target": "raw/RIME-Extend-Dict/luna_pinyin.anime.dict.yaml",
+    "hash": "389d2844cc5681c50bb365097d9f1003869edb13",
+    "size": 478400
+  },
+  {
+    "src": "https://raw.githubusercontent.com/zer4tul/RIME-Extend-Dict/c25819ae1e1139ae3abbc46383b8244408db861e/luna_pinyin.extended/luna_pinyin.game.dict.yaml",
+    "target": "raw/RIME-Extend-Dict/luna_pinyin.game.dict.yaml",
+    "hash": "c2f46142312b6498200396726d393508253657b1",
+    "size": 118233
+  },
+  {
+    "src": "https://raw.githubusercontent.com/zer4tul/RIME-Extend-Dict/c25819ae1e1139ae3abbc46383b8244408db861e/luna_pinyin.extended/luna_pinyin.game_wow.dict.yaml",
+    "target": "raw/RIME-Extend-Dict/luna_pinyin.game_wow.dict.yaml",
+    "hash": "38ba93a8be54fa4e95276a8413cc94f3b4e4b5ec",
+    "size": 2834953
+  },
+  {
+    "src": "https://raw.githubusercontent.com/oldherl/fcitx5-pinyin-minecraft/d587fbe879ec9c4483a1382b16e377a0bfbbf5c7/LICENSE",
+    "target": "raw/fcitx5-pinyin-minecraft/LICENSE",
+    "hash": "68a49daad8ff7e35068f2b7a97d643aab440eaec",
+    "size": 1211
+  },
+  {
+    "src": "https://raw.githubusercontent.com/oldherl/fcitx5-pinyin-minecraft/d587fbe879ec9c4483a1382b16e377a0bfbbf5c7/README.md",
+    "target": "raw/fcitx5-pinyin-minecraft/README.md",
+    "hash": "d9afbc16455978f46fd797704cc3b38ddded9252",
+    "size": 1271
+  },
+  {
+    "src": "https://raw.githubusercontent.com/oldherl/fcitx5-pinyin-minecraft/d587fbe879ec9c4483a1382b16e377a0bfbbf5c7/tests/blob/titles.txt",
+    "target": "raw/fcitx5-pinyin-minecraft/titles.txt",
+    "hash": "71be2d160c52866e406b270c91596b3608f9784a",
+    "size": 1666157
+  },
+  {
+    "src": "https://github.com/outloudvi/mw2fcitx/releases/download/20261211/moegirl.dict.yaml",
+    "target": "raw/mw2fcitx/moegirl.dict.yaml",
+    "hash": "sha256:da2eb46b1cdfe3a28b9861ce5aaaee3d15528eacb8c90b7398667d9794d5aee4",
+    "size": 4145184
+  }
+]

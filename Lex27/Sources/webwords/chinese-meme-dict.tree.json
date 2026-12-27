@@ -1,0 +1,1276 @@
+{
+  "sha": "e02f1eaf823000dbfa31ea0427afe920466f3626",
+  "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/trees/e02f1eaf823000dbfa31ea0427afe920466f3626",
+  "tree": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a8517779e242dec261a4cf279c6fd80e25404740",
+      "size": 294,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/a8517779e242dec261a4cf279c6fd80e25404740"
+    },
+    {
+      "path": "ATTRIBUTION.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "16b782d19b45d5db63fdd12eb3abc67ca787727f",
+      "size": 1905,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/16b782d19b45d5db63fdd12eb3abc67ca787727f"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "985c9f853060fffe69ef31399368b42f0d2be8d7",
+      "size": 3442,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/985c9f853060fffe69ef31399368b42f0d2be8d7"
+    },
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "da6ab6cc8f333d7e89a99812866df8f24374d47c",
+      "size": 18657,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/da6ab6cc8f333d7e89a99812866df8f24374d47c"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "37c0f0b0a64c1ebc0c9abe5310e9bda272c53b7e",
+      "size": 5347,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/37c0f0b0a64c1ebc0c9abe5310e9bda272c53b7e"
+    },
+    {
+      "path": "data",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d2f66e3dae56f6ae5c56646bae82233dfffab75d",
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/trees/d2f66e3dae56f6ae5c56646bae82233dfffab75d"
+    },
+    {
+      "path": "data/g-ai-17.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e783a8700b71437b6ffe677f988ddb1e322c5a45",
+      "size": 28022,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/e783a8700b71437b6ffe677f988ddb1e322c5a45"
+    },
+    {
+      "path": "data/memes.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0304a99bf6cdaa9e065c2aa88b67935cc3593fbb",
+      "size": 2394221,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/0304a99bf6cdaa9e065c2aa88b67935cc3593fbb"
+    },
+    {
+      "path": "data/memes.json.gz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "baf7db91d07a465f1c05e304b8ae9e40d68f95a8",
+      "size": 962502,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/baf7db91d07a465f1c05e304b8ae9e40d68f95a8"
+    },
+    {
+      "path": "data/raw",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b81eaa348061b8a687ba85247852245389097fb8",
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/trees/b81eaa348061b8a687ba85247852245389097fb8"
+    },
+    {
+      "path": "data/raw/g-ai-01.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fdd42bab1d8400c00c5ef094d80238464ead1df0",
+      "size": 22584,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/fdd42bab1d8400c00c5ef094d80238464ead1df0"
+    },
+    {
+      "path": "data/raw/g-ai-02.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4bd6b2a577259aa9076481f75c2546d92118f5f3",
+      "size": 20702,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/4bd6b2a577259aa9076481f75c2546d92118f5f3"
+    },
+    {
+      "path": "data/raw/g-ai-03.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "38c118ede04dd35b106df819237859fbad7d2c72",
+      "size": 21857,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/38c118ede04dd35b106df819237859fbad7d2c72"
+    },
+    {
+      "path": "data/raw/g-ai-04.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c471096faf13feeb9ee30f22a06a87c454aecadd",
+      "size": 21077,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/c471096faf13feeb9ee30f22a06a87c454aecadd"
+    },
+    {
+      "path": "data/raw/g-ai-05.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "597eed419d86b1e60f38953790223a253c2b54b4",
+      "size": 23231,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/597eed419d86b1e60f38953790223a253c2b54b4"
+    },
+    {
+      "path": "data/raw/g-ai-06.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6566ee537ee11d74ea54dc2c95658d5fbd736712",
+      "size": 20802,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/6566ee537ee11d74ea54dc2c95658d5fbd736712"
+    },
+    {
+      "path": "data/raw/g-ai-07.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3926e814ca3a35e67e57973653a4ad671ef0f7ef",
+      "size": 20755,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/3926e814ca3a35e67e57973653a4ad671ef0f7ef"
+    },
+    {
+      "path": "data/raw/g-ai-08.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4e614723d50468aed29ac414fa90917db9c05c3e",
+      "size": 24388,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/4e614723d50468aed29ac414fa90917db9c05c3e"
+    },
+    {
+      "path": "data/raw/g-ai-09.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "32cb2b59773632ca6241d1cc354bb353cdff2ba0",
+      "size": 20805,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/32cb2b59773632ca6241d1cc354bb353cdff2ba0"
+    },
+    {
+      "path": "data/raw/g-ai-10.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "789015373e68602035acd41905e9a7e5356e05de",
+      "size": 21545,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/789015373e68602035acd41905e9a7e5356e05de"
+    },
+    {
+      "path": "data/raw/g-ai-11.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b1ab8544a8e5a3287d2cdfa123bf0ba463a1203e",
+      "size": 24678,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/b1ab8544a8e5a3287d2cdfa123bf0ba463a1203e"
+    },
+    {
+      "path": "data/raw/g-ai-12.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fe925816d53b940c3b15bdf6a0423251a1e7c2a8",
+      "size": 22623,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/fe925816d53b940c3b15bdf6a0423251a1e7c2a8"
+    },
+    {
+      "path": "data/raw/g-ai-13.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bcb9e8c8f91607eb2282aa4623919b2a8060ab9d",
+      "size": 25634,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/bcb9e8c8f91607eb2282aa4623919b2a8060ab9d"
+    },
+    {
+      "path": "data/raw/g-ai-14.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c518f005cc98097886cb5467ace2332704acc426",
+      "size": 16279,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/c518f005cc98097886cb5467ace2332704acc426"
+    },
+    {
+      "path": "data/raw/g-ai-14b.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1a4de3d5d750977ea7286c8c5b3ffad37b96e43e",
+      "size": 23845,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/1a4de3d5d750977ea7286c8c5b3ffad37b96e43e"
+    },
+    {
+      "path": "data/raw/g-ai-15.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "956e95213611464722bca379e686befab109e248",
+      "size": 27945,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/956e95213611464722bca379e686befab109e248"
+    },
+    {
+      "path": "data/raw/g-ai-16.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "34aafe7c18c623aac16d80d7ae953695e55814a7",
+      "size": 23621,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/34aafe7c18c623aac16d80d7ae953695e55814a7"
+    },
+    {
+      "path": "data/raw/g-ai-17.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ba4f26fa6f1955b0695be73ba4339ad3c141c182",
+      "size": 23603,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/ba4f26fa6f1955b0695be73ba4339ad3c141c182"
+    },
+    {
+      "path": "data/raw/g-ai-18.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e2e47a44f6947f44d329d289ecb5d0af65cde427",
+      "size": 22667,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/e2e47a44f6947f44d329d289ecb5d0af65cde427"
+    },
+    {
+      "path": "data/raw/g-ai-19.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2dc277ca59b7283bed330e9ba7d0f8706b7167ba",
+      "size": 19170,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/2dc277ca59b7283bed330e9ba7d0f8706b7167ba"
+    },
+    {
+      "path": "data/raw/g-ai-20.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8131819d8b0b1991c2d8f13a05321a7696c2ebfa",
+      "size": 23658,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/8131819d8b0b1991c2d8f13a05321a7696c2ebfa"
+    },
+    {
+      "path": "data/raw/g-ai-deepseek.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "477bd25f33a92841baee106384cd81c45882f16f",
+      "size": 11351,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/477bd25f33a92841baee106384cd81c45882f16f"
+    },
+    {
+      "path": "data/raw/g-culture-01.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8198b5b7d1b6b2ac4f99ffe4acb1d00ad76940be",
+      "size": 19891,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/8198b5b7d1b6b2ac4f99ffe4acb1d00ad76940be"
+    },
+    {
+      "path": "data/raw/g-culture-02.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8e98a35056779b05576e2bf5871224182e7bf940",
+      "size": 23446,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/8e98a35056779b05576e2bf5871224182e7bf940"
+    },
+    {
+      "path": "data/raw/g-culture-03.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "37965ee5b60de40f8e013414f54309ff455abfea",
+      "size": 26439,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/37965ee5b60de40f8e013414f54309ff455abfea"
+    },
+    {
+      "path": "data/raw/g-culture-04.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0b36664bbede5b408f2e9b7ebcca3cc24536cc1a",
+      "size": 22591,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/0b36664bbede5b408f2e9b7ebcca3cc24536cc1a"
+    },
+    {
+      "path": "data/raw/g-culture-05.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0d59eca8b27b1a0ce6d6e88e060abf0215818102",
+      "size": 24761,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/0d59eca8b27b1a0ce6d6e88e060abf0215818102"
+    },
+    {
+      "path": "data/raw/g-culture-06.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dd122ca1140562224341d8041f1593366aafec3e",
+      "size": 28946,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/dd122ca1140562224341d8041f1593366aafec3e"
+    },
+    {
+      "path": "data/raw/g-culture-07.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4834d038956abc2428986cee3350e0833b031b90",
+      "size": 20957,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/4834d038956abc2428986cee3350e0833b031b90"
+    },
+    {
+      "path": "data/raw/g-culture-08.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c73997fd089f7132ec38f146da304040a0f9c9c0",
+      "size": 23468,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/c73997fd089f7132ec38f146da304040a0f9c9c0"
+    },
+    {
+      "path": "data/raw/g-culture-09.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8f8995c92dfc35ad167544b954f9973fe521aee8",
+      "size": 18951,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/8f8995c92dfc35ad167544b954f9973fe521aee8"
+    },
+    {
+      "path": "data/raw/g-culture-10.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "19acd8d05d58585502e3706624b568843c0cda8d",
+      "size": 27670,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/19acd8d05d58585502e3706624b568843c0cda8d"
+    },
+    {
+      "path": "data/raw/g-culture-11.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1608673164e85925f336c336d950be7ff0b61dc1",
+      "size": 25596,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/1608673164e85925f336c336d950be7ff0b61dc1"
+    },
+    {
+      "path": "data/raw/g-culture-12.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3ccbba556920179b7f4fb494bc4248bae410c63d",
+      "size": 24543,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/3ccbba556920179b7f4fb494bc4248bae410c63d"
+    },
+    {
+      "path": "data/raw/g-culture-13.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d0983ce4553aa97b59561c48457f45b3ea002589",
+      "size": 23545,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/d0983ce4553aa97b59561c48457f45b3ea002589"
+    },
+    {
+      "path": "data/raw/g-culture-14.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "efa7cae4d22dc0c4630c61c31796f6f5222630dc",
+      "size": 24727,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/efa7cae4d22dc0c4630c61c31796f6f5222630dc"
+    },
+    {
+      "path": "data/raw/g-culture-15.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7051b2d94d0c6f6d2c144bd9deb9e25b2831985d",
+      "size": 23923,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/7051b2d94d0c6f6d2c144bd9deb9e25b2831985d"
+    },
+    {
+      "path": "data/raw/g-culture-16.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9d8cb5f7c6b56896f4ee0b4d883f1573407eb3d4",
+      "size": 29223,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/9d8cb5f7c6b56896f4ee0b4d883f1573407eb3d4"
+    },
+    {
+      "path": "data/raw/g-culture-17.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f4341e99917ec9b459f85abb6f75bdc30964ca88",
+      "size": 23759,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/f4341e99917ec9b459f85abb6f75bdc30964ca88"
+    },
+    {
+      "path": "data/raw/g-culture-18.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cfc5f1321c70250c3e73f4d47ed04e88ee8d0d3d",
+      "size": 26560,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/cfc5f1321c70250c3e73f4d47ed04e88ee8d0d3d"
+    },
+    {
+      "path": "data/raw/g-culture-19.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5b21f031b7293837c525c869cb2da91ddfa88abf",
+      "size": 23584,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/5b21f031b7293837c525c869cb2da91ddfa88abf"
+    },
+    {
+      "path": "data/raw/g-culture-20.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2adb1fa5613b04b113e691a2ba5acd7f5bbde40c",
+      "size": 20638,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/2adb1fa5613b04b113e691a2ba5acd7f5bbde40c"
+    },
+    {
+      "path": "data/raw/g-era-01.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a825565676e698f2c8616dd4412073663b22a55d",
+      "size": 23482,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/a825565676e698f2c8616dd4412073663b22a55d"
+    },
+    {
+      "path": "data/raw/g-era-02.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bf9adedb415486e2b38c62f548cc05ab624e4ea1",
+      "size": 23512,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/bf9adedb415486e2b38c62f548cc05ab624e4ea1"
+    },
+    {
+      "path": "data/raw/g-era-03.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "549d109b10d070129977e1dd3f91e22bad8ca2c5",
+      "size": 19077,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/549d109b10d070129977e1dd3f91e22bad8ca2c5"
+    },
+    {
+      "path": "data/raw/g-era-04.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c40cc59c0e80cac2a9d0838647cbea57b50fc438",
+      "size": 22588,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/c40cc59c0e80cac2a9d0838647cbea57b50fc438"
+    },
+    {
+      "path": "data/raw/g-era-05.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b1abd672ad4e2c59e3808486f6e41ed360feeaa2",
+      "size": 22901,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/b1abd672ad4e2c59e3808486f6e41ed360feeaa2"
+    },
+    {
+      "path": "data/raw/g-era-06.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fbe7cbee77baced289b15a35877b4254f5352d74",
+      "size": 21417,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/fbe7cbee77baced289b15a35877b4254f5352d74"
+    },
+    {
+      "path": "data/raw/g-era-07.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "be2abcad2f117d420310166655da7535c7dc41a2",
+      "size": 22067,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/be2abcad2f117d420310166655da7535c7dc41a2"
+    },
+    {
+      "path": "data/raw/g-era-08.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "54dfc3c61789d5bc24ee2c75901705f0850a5836",
+      "size": 21021,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/54dfc3c61789d5bc24ee2c75901705f0850a5836"
+    },
+    {
+      "path": "data/raw/g-era-09.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1d74202a4f78237c730c8806f3cb8e4d99d4be31",
+      "size": 22634,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/1d74202a4f78237c730c8806f3cb8e4d99d4be31"
+    },
+    {
+      "path": "data/raw/g-era-10.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3595f5f0c1c721bda3b564565540da337a49304f",
+      "size": 24087,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/3595f5f0c1c721bda3b564565540da337a49304f"
+    },
+    {
+      "path": "data/raw/g-era-11.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8dbdad2eeabbe664fb59d71226229f2f7eda269e",
+      "size": 25166,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/8dbdad2eeabbe664fb59d71226229f2f7eda269e"
+    },
+    {
+      "path": "data/raw/g-era-12.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "82235dbb5e3fc067b68e94b80e04a1093168dfd5",
+      "size": 21922,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/82235dbb5e3fc067b68e94b80e04a1093168dfd5"
+    },
+    {
+      "path": "data/raw/g-era-13.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ae77ff0871295e7491c3ac3adfe5b39cd43a0632",
+      "size": 24963,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/ae77ff0871295e7491c3ac3adfe5b39cd43a0632"
+    },
+    {
+      "path": "data/raw/g-era-14.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fe48b354123c7ddc6499b9639d1491d4da029cac",
+      "size": 18470,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/fe48b354123c7ddc6499b9639d1491d4da029cac"
+    },
+    {
+      "path": "data/raw/g-era-15.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ea1be546f625bbce4c43ea67e4990f88b022afe6",
+      "size": 23658,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/ea1be546f625bbce4c43ea67e4990f88b022afe6"
+    },
+    {
+      "path": "data/raw/g-era-2005.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d312a995098473f60e5081e539f8f1cb371f114f",
+      "size": 10075,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/d312a995098473f60e5081e539f8f1cb371f114f"
+    },
+    {
+      "path": "data/raw/g-era-2024.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b3c163c4f6c8ba031fb05c4aba0d2b9ef8e2bd9c",
+      "size": 9639,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/b3c163c4f6c8ba031fb05c4aba0d2b9ef8e2bd9c"
+    },
+    {
+      "path": "data/raw/g-expr-01.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "35e6eb6406b337899a194b1f1632caf5d4cf1544",
+      "size": 28145,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/35e6eb6406b337899a194b1f1632caf5d4cf1544"
+    },
+    {
+      "path": "data/raw/g-expr-02.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "03954613d97b8d2c0cc832cb0a4dd0192491bc33",
+      "size": 29202,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/03954613d97b8d2c0cc832cb0a4dd0192491bc33"
+    },
+    {
+      "path": "data/raw/g-expr-03.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0b9d8c4f223b9d93d9fbc9b4bef9e1bd6a1875d1",
+      "size": 27659,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/0b9d8c4f223b9d93d9fbc9b4bef9e1bd6a1875d1"
+    },
+    {
+      "path": "data/raw/g-expr-04.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a115ca47c90dbb30f2fb8aa4980d89b5ed42f9fb",
+      "size": 21137,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/a115ca47c90dbb30f2fb8aa4980d89b5ed42f9fb"
+    },
+    {
+      "path": "data/raw/g-expr-05.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "95765909ba64ed42d1c134d7c1821870028559f2",
+      "size": 24205,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/95765909ba64ed42d1c134d7c1821870028559f2"
+    },
+    {
+      "path": "data/raw/g-expr-06.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b7f23353c21dd09db0e752b8cb1ec4404a68d9d4",
+      "size": 23820,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/b7f23353c21dd09db0e752b8cb1ec4404a68d9d4"
+    },
+    {
+      "path": "data/raw/g-expr-07.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4e3f118d8968b32cc66f0a7f447e2c9e430689b1",
+      "size": 23998,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/4e3f118d8968b32cc66f0a7f447e2c9e430689b1"
+    },
+    {
+      "path": "data/raw/g-expr-08.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "70e8133fc78aaba161fb829388a052cdc6326892",
+      "size": 18508,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/70e8133fc78aaba161fb829388a052cdc6326892"
+    },
+    {
+      "path": "data/raw/g-expr-09.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4cac46e9cc60441b86b578b29f2a0cc294685c08",
+      "size": 19534,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/4cac46e9cc60441b86b578b29f2a0cc294685c08"
+    },
+    {
+      "path": "data/raw/g-expr-10.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ad72d1512658e15abbeef229e8c0136fb896d563",
+      "size": 26798,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/ad72d1512658e15abbeef229e8c0136fb896d563"
+    },
+    {
+      "path": "data/raw/g-expr-11.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3bd7594f6fe329a7b717458e1d76d1f5e293e56e",
+      "size": 20575,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/3bd7594f6fe329a7b717458e1d76d1f5e293e56e"
+    },
+    {
+      "path": "data/raw/g-expr-12.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7403aa27ee8c4e03492b7d513963d2c63cab51f8",
+      "size": 23502,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/7403aa27ee8c4e03492b7d513963d2c63cab51f8"
+    },
+    {
+      "path": "data/raw/g-expr-danmu.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dbabadc4df51f7702ed9521d406178a58e5fb6e7",
+      "size": 19077,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/dbabadc4df51f7702ed9521d406178a58e5fb6e7"
+    },
+    {
+      "path": "data/raw/g-life-01.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3a5e41c972fb2f87f7864284902c9a5d59abfb16",
+      "size": 23712,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/3a5e41c972fb2f87f7864284902c9a5d59abfb16"
+    },
+    {
+      "path": "data/raw/g-life-02.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "16f00f08fa1ddf4b2bcbb51db19f1b6afbef24da",
+      "size": 21184,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/16f00f08fa1ddf4b2bcbb51db19f1b6afbef24da"
+    },
+    {
+      "path": "data/raw/g-life-03.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4875c8c9ea0776c8ae22ff247d51f9271391ef56",
+      "size": 21847,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/4875c8c9ea0776c8ae22ff247d51f9271391ef56"
+    },
+    {
+      "path": "data/raw/g-life-04.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "97b1cd0280a91036d38c3e4ecdd3bfb9705b85d3",
+      "size": 26437,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/97b1cd0280a91036d38c3e4ecdd3bfb9705b85d3"
+    },
+    {
+      "path": "data/raw/g-life-05.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac3a6ca609f8d3b904d3d377ca5c5a6d3feb62dc",
+      "size": 21816,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/ac3a6ca609f8d3b904d3d377ca5c5a6d3feb62dc"
+    },
+    {
+      "path": "data/raw/g-life-06.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3a573371736db136cfb6523f81af9c3b83b94dc",
+      "size": 20844,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/a3a573371736db136cfb6523f81af9c3b83b94dc"
+    },
+    {
+      "path": "data/raw/g-life-07.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6e0a026b03db8b53bddd3cdfec51f3dc35b152c6",
+      "size": 22128,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/6e0a026b03db8b53bddd3cdfec51f3dc35b152c6"
+    },
+    {
+      "path": "data/raw/g-life-08.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e94da392bd16fe3b4ad391eaafc1ab7cf242b968",
+      "size": 21459,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/e94da392bd16fe3b4ad391eaafc1ab7cf242b968"
+    },
+    {
+      "path": "data/raw/g-life-09.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "720fc277cc6fbec619bf3af229f48a1b7097759f",
+      "size": 22542,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/720fc277cc6fbec619bf3af229f48a1b7097759f"
+    },
+    {
+      "path": "data/raw/g-life-10.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "47ddafa487dd246639136845724784ac99e649b8",
+      "size": 25741,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/47ddafa487dd246639136845724784ac99e649b8"
+    },
+    {
+      "path": "data/raw/g-life-11.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "88ba26f68390d9a040e7088c32819b6b7a5a65da",
+      "size": 25447,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/88ba26f68390d9a040e7088c32819b6b7a5a65da"
+    },
+    {
+      "path": "data/raw/g-life-12.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5b6350deee6bb0c8f0baf0a631345b89618e7a07",
+      "size": 21932,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/5b6350deee6bb0c8f0baf0a631345b89618e7a07"
+    },
+    {
+      "path": "data/raw/g-life-13.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5171d43ba2e00c994968e9d8699a3912bcac765d",
+      "size": 24508,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/5171d43ba2e00c994968e9d8699a3912bcac765d"
+    },
+    {
+      "path": "data/raw/g-life-14.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "be507ff2e62de58f75c4aa161e6357eb229d7839",
+      "size": 22754,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/be507ff2e62de58f75c4aa161e6357eb229d7839"
+    },
+    {
+      "path": "data/raw/g-life-15.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f374c75fc065c0d9086a0452569b9fcb3a0b7778",
+      "size": 18303,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/f374c75fc065c0d9086a0452569b9fcb3a0b7778"
+    },
+    {
+      "path": "data/raw/g-life-16.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "75502e829c2bc5d6fe0a6b162ccb67378f005156",
+      "size": 21652,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/75502e829c2bc5d6fe0a6b162ccb67378f005156"
+    },
+    {
+      "path": "data/raw/g-life-17.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "99aa6da6c6aea6721017d25e959f939796d802e1",
+      "size": 20546,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/99aa6da6c6aea6721017d25e959f939796d802e1"
+    },
+    {
+      "path": "data/raw/g-life-18.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9842744c92b9513deceebabab1da22d8eb2a4d48",
+      "size": 21774,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/9842744c92b9513deceebabab1da22d8eb2a4d48"
+    },
+    {
+      "path": "data/raw/g-life-19.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1652d483c1672ad86241542dfffaed45113d4d66",
+      "size": 26899,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/1652d483c1672ad86241542dfffaed45113d4d66"
+    },
+    {
+      "path": "data/raw/g-life-20.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e914ac1836172d2d7ad0e24515a887233ff77b63",
+      "size": 30474,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/e914ac1836172d2d7ad0e24515a887233ff77b63"
+    },
+    {
+      "path": "data/raw/g-life-21.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6a4e03f066826f247319588783729d5c758e2bf5",
+      "size": 22225,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/6a4e03f066826f247319588783729d5c758e2bf5"
+    },
+    {
+      "path": "data/raw/g-life-22.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "79f0a07a2e59c45d45d085f1bb20bfd3b68fd893",
+      "size": 25452,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/79f0a07a2e59c45d45d085f1bb20bfd3b68fd893"
+    },
+    {
+      "path": "data/raw/g-life-23.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "37890e2637b20d5ade5f06c4e7bdb634ad15a1d5",
+      "size": 18762,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/37890e2637b20d5ade5f06c4e7bdb634ad15a1d5"
+    },
+    {
+      "path": "data/raw/g-life-24.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a752a44f0127c7365533c958fdcd0644be2f722e",
+      "size": 24555,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/a752a44f0127c7365533c958fdcd0644be2f722e"
+    },
+    {
+      "path": "data/raw/g-life-25.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c0ebab9456f94bddb389b2c03e4ee22877e0fb50",
+      "size": 20381,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/c0ebab9456f94bddb389b2c03e4ee22877e0fb50"
+    },
+    {
+      "path": "data/raw/g-life-26.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "03681b7883f45da83a1331a44fed9a6d17454b50",
+      "size": 22996,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/03681b7883f45da83a1331a44fed9a6d17454b50"
+    },
+    {
+      "path": "data/raw/g-life-27.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "190ec5eab8387777ff7b8aa40dc074b3d208c4c8",
+      "size": 19959,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/190ec5eab8387777ff7b8aa40dc074b3d208c4c8"
+    },
+    {
+      "path": "data/raw/g-life-28.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ae712b561474214eddc78f8cefaf5a2fbe63e037",
+      "size": 21581,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/ae712b561474214eddc78f8cefaf5a2fbe63e037"
+    },
+    {
+      "path": "data/raw/g-life-29.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c2ebcf426343f69368f337b6049783b66a8d8d64",
+      "size": 21432,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/c2ebcf426343f69368f337b6049783b66a8d8d64"
+    },
+    {
+      "path": "data/raw/g-life-30.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "05c4be7ed6e510af986abfe02b76cdb530728ebb",
+      "size": 24525,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/05c4be7ed6e510af986abfe02b76cdb530728ebb"
+    },
+    {
+      "path": "data/raw/g-media-01.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e61fdd3888302baa44a5b7b12a0a30804dc90897",
+      "size": 27353,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/e61fdd3888302baa44a5b7b12a0a30804dc90897"
+    },
+    {
+      "path": "data/raw/g-media-02.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9bd5dbcbf7c31974943d6b5b7090e54419d0a3f8",
+      "size": 19305,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/9bd5dbcbf7c31974943d6b5b7090e54419d0a3f8"
+    },
+    {
+      "path": "data/raw/g-media-03.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7057bdf8645782d068cd08631ee747ad101e4f19",
+      "size": 23568,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/7057bdf8645782d068cd08631ee747ad101e4f19"
+    },
+    {
+      "path": "data/raw/g-media-04.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "47806d2aee149b8a2f97283d502c94f716e354f1",
+      "size": 26875,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/47806d2aee149b8a2f97283d502c94f716e354f1"
+    },
+    {
+      "path": "data/raw/g-media-05.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6dda669cd1f26afe40bf1d8414fc6b0fac625f6c",
+      "size": 23491,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/6dda669cd1f26afe40bf1d8414fc6b0fac625f6c"
+    },
+    {
+      "path": "data/raw/g-media-06.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f05486dcc12014e6eb8d1810275ae82042b8d8f4",
+      "size": 28278,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/f05486dcc12014e6eb8d1810275ae82042b8d8f4"
+    },
+    {
+      "path": "data/raw/g-media-07.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fb6aec2a316f3d3ea32289f0d391b780e484955d",
+      "size": 34530,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/fb6aec2a316f3d3ea32289f0d391b780e484955d"
+    },
+    {
+      "path": "data/raw/g-media-08.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "88f08649eb0d3ebf1791fc328f79ab812f3c762f",
+      "size": 28182,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/88f08649eb0d3ebf1791fc328f79ab812f3c762f"
+    },
+    {
+      "path": "data/raw/g-media-09.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3fe3e82b0f33417481bc8e332fbb3c1b51d7fde0",
+      "size": 22129,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/3fe3e82b0f33417481bc8e332fbb3c1b51d7fde0"
+    },
+    {
+      "path": "data/raw/g-media-10.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "053704c2ff4559f49fb62dbea7de37f118e50dc3",
+      "size": 20311,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/053704c2ff4559f49fb62dbea7de37f118e50dc3"
+    },
+    {
+      "path": "data/raw/g-media-11.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "204c9decf5658eaa583902cb832522446ee43846",
+      "size": 27119,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/204c9decf5658eaa583902cb832522446ee43846"
+    },
+    {
+      "path": "data/raw/g-media-12.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ffbc778b2503832bcf47d8cc4d16807177aa4ed7",
+      "size": 22562,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/ffbc778b2503832bcf47d8cc4d16807177aa4ed7"
+    },
+    {
+      "path": "data/raw/g-media-13.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5b468848986df0b64d84a368dd7d279534fb2926",
+      "size": 26245,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/5b468848986df0b64d84a368dd7d279534fb2926"
+    },
+    {
+      "path": "data/raw/g-media-14.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c933f0750d5141f128ce865addc128d6cd0a6881",
+      "size": 25542,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/c933f0750d5141f128ce865addc128d6cd0a6881"
+    },
+    {
+      "path": "data/raw/g-media-15.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "32949dd3435e41c2bd2bcc757eaf56159a6e0ce7",
+      "size": 4668,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/32949dd3435e41c2bd2bcc757eaf56159a6e0ce7"
+    },
+    {
+      "path": "data/raw/g-media-15b.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e6141c52d00646f019d856e19f3ab0074d92f3bf",
+      "size": 23363,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/e6141c52d00646f019d856e19f3ab0074d92f3bf"
+    },
+    {
+      "path": "data/raw/g-media-16.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fc12b5d6c4d5d4a101051e8f6efa56561115d25f",
+      "size": 24016,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/fc12b5d6c4d5d4a101051e8f6efa56561115d25f"
+    },
+    {
+      "path": "data/raw/g-media-17.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f0119030bff51c304d4c88112f919ffc41772f55",
+      "size": 23649,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/f0119030bff51c304d4c88112f919ffc41772f55"
+    },
+    {
+      "path": "data/raw/g-media-gameterms.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "238690f6751241011846815dc87681e3dcf127e4",
+      "size": 19453,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/238690f6751241011846815dc87681e3dcf127e4"
+    },
+    {
+      "path": "data/raw/t-brand.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "28b722b961361439a512fa014a428234c9af1d2c",
+      "size": 22075,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/28b722b961361439a512fa014a428234c9af1d2c"
+    },
+    {
+      "path": "data/raw/t-cat.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2b65ed4863ac7a8b7e1381dda3f3ea137e898489",
+      "size": 22049,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/2b65ed4863ac7a8b7e1381dda3f3ea137e898489"
+    },
+    {
+      "path": "data/raw/t-catchphrase.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8faacd8c55a408f77cba0ee1ea30843d7d1b701f",
+      "size": 18147,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/8faacd8c55a408f77cba0ee1ea30843d7d1b701f"
+    },
+    {
+      "path": "data/raw/t-decoration.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0113e11b79e02dc2561f1c4bc1e890c075f8e825",
+      "size": 20159,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/0113e11b79e02dc2561f1c4bc1e890c075f8e825"
+    },
+    {
+      "path": "data/raw/t-dialect2.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "38eabcc753e9488ae1fa56f27cc28a568d37bd87",
+      "size": 20077,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/38eabcc753e9488ae1fa56f27cc28a568d37bd87"
+    },
+    {
+      "path": "data/raw/t-dog.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bb036be81c465b689621ec5c8c4fd11b6f1df0aa",
+      "size": 20584,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/bb036be81c465b689621ec5c8c4fd11b6f1df0aa"
+    },
+    {
+      "path": "data/raw/t-emoji.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b79a1edeac49c26afd447e1a1df44c15fdf51ad3",
+      "size": 20851,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/b79a1edeac49c26afd447e1a1df44c15fdf51ad3"
+    },
+    {
+      "path": "data/raw/t-festival2.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e1de70978c2b86a532f60c7a66f898fedb987e26",
+      "size": 23511,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/e1de70978c2b86a532f60c7a66f898fedb987e26"
+    },
+    {
+      "path": "data/raw/t-gamer.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8e7cdd7403a0835a96f342c81ecb474ad1ff52a7",
+      "size": 21267,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/8e7cdd7403a0835a96f342c81ecb474ad1ff52a7"
+    },
+    {
+      "path": "data/raw/t-gen-z.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0fa2b7af6b028d655fac47b6d28ec87797b0517f",
+      "size": 21712,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/0fa2b7af6b028d655fac47b6d28ec87797b0517f"
+    },
+    {
+      "path": "data/raw/t-grad.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1884eb624ae27541e8af7dd3982da05090738f1d",
+      "size": 18147,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/1884eb624ae27541e8af7dd3982da05090738f1d"
+    },
+    {
+      "path": "data/raw/t-guoman.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e100985e047440792a04774061a64c0f6e0c4e96",
+      "size": 21421,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/e100985e047440792a04774061a64c0f6e0c4e96"
+    },
+    {
+      "path": "data/raw/t-history2.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "acd5a7bb69ab5713aaf9720f3a9aae6fdac2a083",
+      "size": 24691,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/acd5a7bb69ab5713aaf9720f3a9aae6fdac2a083"
+    },
+    {
+      "path": "data/raw/t-idiom.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7f5d94500060ae4795498d92a0e4872809348aa6",
+      "size": 18877,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/7f5d94500060ae4795498d92a0e4872809348aa6"
+    },
+    {
+      "path": "data/raw/t-interview.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "83912d2e5d992199a0992b2a62a66f10e6e58ff3",
+      "size": 19049,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/83912d2e5d992199a0992b2a62a66f10e6e58ff3"
+    },
+    {
+      "path": "data/raw/t-jp-cn.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cfec93133cbdc1c12b4d9ec9e6bb4bf670dd8c34",
+      "size": 24588,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/cfec93133cbdc1c12b4d9ec9e6bb4bf670dd8c34"
+    },
+    {
+      "path": "data/raw/t-kaomoji.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a5754d66412627af76d16c910750fdfce3f52c9c",
+      "size": 20856,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/a5754d66412627af76d16c910750fdfce3f52c9c"
+    },
+    {
+      "path": "data/raw/t-kids.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "69ca9f7b76c0cb07bfd2bcdb8d6a4fdf31376e30",
+      "size": 20195,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/69ca9f7b76c0cb07bfd2bcdb8d6a4fdf31376e30"
+    },
+    {
+      "path": "data/raw/t-kpop.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "430a50391f37dcd43aeb395dfbd97cf609c697ba",
+      "size": 22345,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/430a50391f37dcd43aeb395dfbd97cf609c697ba"
+    },
+    {
+      "path": "data/raw/t-live.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ad8c78a4ce9e33b38aa6c7002f61fa7ff4034d86",
+      "size": 18506,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/ad8c78a4ce9e33b38aa6c7002f61fa7ff4034d86"
+    },
+    {
+      "path": "data/raw/t-matchmaking.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2168d786f1f90dffc6bd663852f394a226815770",
+      "size": 22185,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/2168d786f1f90dffc6bd663852f394a226815770"
+    },
+    {
+      "path": "data/raw/t-music.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6100beb39e43af471e06f68fa4595d38d30a254e",
+      "size": 20528,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/6100beb39e43af471e06f68fa4595d38d30a254e"
+    },
+    {
+      "path": "data/raw/t-nostalgia.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d2ddfb0493327ef058c8b28c780576c535698215",
+      "size": 20292,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/d2ddfb0493327ef058c8b28c780576c535698215"
+    },
+    {
+      "path": "data/raw/t-platform.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "053bf4a4928370e16a8688f02e862732ac6d396d",
+      "size": 24223,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/053bf4a4928370e16a8688f02e862732ac6d396d"
+    },
+    {
+      "path": "data/raw/t-skincare.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "acb482534df720781e04b1db1b2f0d17c89c177c",
+      "size": 18541,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/acb482534df720781e04b1db1b2f0d17c89c177c"
+    },
+    {
+      "path": "data/raw/t-tvgenre.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7297d791c5db0da3222288685442d6c57cd8dc65",
+      "size": 19965,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/7297d791c5db0da3222288685442d6c57cd8dc65"
+    },
+    {
+      "path": "scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "667f5d19f69db9f949aa4d97542f8f008dbe5f69",
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/trees/667f5d19f69db9f949aa4d97542f8f008dbe5f69"
+    },
+    {
+      "path": "scripts/merge.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "72979ed3c0a9d63e7369ac0113aff54c90159f6e",
+      "size": 6383,
+      "url": "https://api.github.com/repos/re-skylar/chinese-meme-dict/git/blobs/72979ed3c0a9d63e7369ac0113aff54c90159f6e"
+    }
+  ],
+  "truncated": false
+}

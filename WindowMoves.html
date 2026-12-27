@@ -1,0 +1,18 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>阿巴龙 · 窗框动作研究</title>
+<style>
+*{box-sizing:border-box}body{background:#18172a;color:#f6f2ff;margin:0;font:15px "Microsoft YaHei UI",sans-serif}main{max-width:1230px;margin:6vh auto;padding:20px}header{border-bottom:1px solid #504363;margin-bottom:24px;padding-bottom:14px}h1{font-size:clamp(24px,4vw,40px);letter-spacing:2px;margin:10px 0}small,span{color:#c9b6fa;letter-spacing:2px}section{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}figure{background:radial-gradient(ellipse at bottom,#4a395e,#2d2744);border-radius:22px;margin:0;padding:16px;position:relative;overflow:hidden;isolation:isolate}figure::before{position:absolute;content:"";width:31%;left:0;bottom:0;top:26%;border-radius:0 14px 0 0;background:#d3c1ff19;border-right:2px solid #dcc1ff77;border-top:2px solid #dcc1ff77;z-index:-1}figcaption{display:flex;justify-content:space-between;font-size:19px;align-items:center}span{font:13px monospace}img{width:100%;display:block}footer{display:flex;gap:14px;padding:24px 0;align-items:center;flex-wrap:wrap}button{background:#e7dafa;color:#3c2c4c;border:0;border-radius:14px;font:inherit;padding:10px 24px;cursor:pointer}input{flex:1;accent-color:#c9b6fa}output{font-family:monospace}p{line-height:1.65;color:#beb5d4}
+figure::before{display:none}main{max-width:1400px}figure{padding:8px}figcaption{margin:6px}.render{position:relative;isolation:isolate}.rail{position:absolute;height:100%;width:12px;left:33.5%;top:0;background:repeating-linear-gradient(#e6cfff 0 2%,transparent 2% 50%);background-size:100% 19%;border-left:2px solid #cfbfee99;z-index:-1}.right .rail{left:auto;right:33.5%;transform:scaleX(-1)}section{grid-template-columns:repeat(4,1fr);margin-bottom:12px}figcaption{font-size:14px}@media(max-width:850px){section{grid-template-columns:repeat(2,1fr)}}footer{margin-bottom:5px;padding:5px 0 15px}</style>
+<main><header><small>ABA &nbsp; / &nbsp; BLENDER 5.3 &nbsp; / &nbsp; V15</small><h1>阿巴龙 · 转身与抓握</h1></header>
+<footer><button id="play">暂停</button><input id="scrub" aria-label="逐帧预览" type="range" min="0" max="23" value="0"><output id="label"></output></footer>
+<section class="left"></section><section class="right"></section>
+<p>上排朝左，下排朝右，均由 Blender 原模型直接渲染。发饰和尾巴固定在角色自身的一侧。攀爬栏杆每 24 帧下行角色画布高度的 19%，对照刻度可检查指尖抓握和换手。</p></main>
+<script>
+const sets=['White15','White15R'].map(d=>Array.from({length:84},(_,j)=>{const a=new Image();a.src=d+'/0'+(121+j)+'.png';return a}))
+const blocks=[...document.querySelectorAll('section')],btn=document.getElementById('play'),bar=document.getElementById('scrub'),label=document.getElementById('label')
+blocks.forEach(section=>section.innerHTML=['转身靠近','交替攀爬','握紧拉扯','挂边等待'].map(title=>'<figure><figcaption>'+title+'<span></span></figcaption><div class="render"><div class="rail"></div><img alt="'+title+'"></div></figure>').join(''))
+let playing=true
+function draw(v){bar.value=v;label.textContent=(v+1)+' / 24';blocks.forEach((section,row)=>section.querySelectorAll('figure').forEach((cell,k)=>{const idx=k===0?72+Math.min(v,23-v):(k-1)*24+v;cell.querySelector('img').src=sets[row][idx].src;cell.querySelector('span').textContent=idx+121;if(k===1)cell.querySelector('.rail').style.backgroundPositionY=(100*.19*v/24/.81)+'%'}))}
+function pause(v){playing=v;btn.textContent=v?'暂停':'播放'}
+btn.onclick=()=>pause(!playing);bar.oninput=()=>{pause(false);draw(+bar.value)};draw(0);setInterval(()=>{if(playing)draw((+bar.value+1)%24)},1000/16)
+</script></html>
