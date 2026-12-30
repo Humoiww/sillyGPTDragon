@@ -2,6 +2,15 @@
 
 Windows 桌宠和龙窝拼音的 V36 Full 开发工程。包含实时 3D 龙娘、可互动的龙床、窗口动作、Codex 对话与自主行为、四川模糊音和本地语境选词。
 
+## 代码许可
+
+欢迎 Fork 阿巴龙，自己改着玩，也欢迎把改版分享给大家。项目作者有权许可的原创程序代码和脚本采用 [PolyForm Noncommercial 1.0.0](LICENSE)（`PolyForm-Noncommercial-1.0.0`）。
+
+- **可以做什么**　出于非商业目的使用、修改、制作衍生作品，分享源码或编译版。无需公开自己的修改源码。
+- **分享时带上什么**　请随代码或程序附上许可证全文或[官方条款链接](https://polyformproject.org/licenses/noncommercial/1.0.0)，并保留 [NOTICE.md](NOTICE.md) 中以 `Required Notice:` 开头的署名行。
+- **商业用途**　将代码做成付费产品、广告变现或用于商业服务等，通常需要另行取得授权。许可证对教育机构、公共研究机构等列明的组织有专门许可，详见原文。
+- **适用范围**　角色形象、模型、图像、词库、训练数据、模型数据、第三方组件及另有许可的内容均不在上述代码许可范围内。分享含这些内容的版本时，请逐项核对[素材与第三方许可说明](NOTICE.md)。
+
 ## 角色署名
 
 阿巴龙的形象参考了 **[ZipZipPipe](https://space.bilibili.com/4168597)** 创作的 GPT 白龙娘。原作见 [Pixiv《AI娘化》](https://www.pixiv.net/artworks/148186519)，二创说明见 [B 站《“亿万”身家的她们》](https://www.bilibili.com/video/BV1bARXBYEZz/) 的视频简介。

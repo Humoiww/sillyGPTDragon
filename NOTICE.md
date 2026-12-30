@@ -1,5 +1,11 @@
 # 阿巴龙 · 素材与第三方许可说明
 
+## 原创程序代码与脚本
+
+Required Notice: Copyright (c) 2026 Humoiww — sillyGPTDragon (https://github.com/Humoiww/sillyGPTDragon)
+
+[PolyForm Noncommercial License 1.0.0](LICENSE) 仅适用于项目作者有权许可的原创程序代码和脚本。第三方代码及另有许可的内容保留各自条款。该许可不涵盖角色、美术、模型、词库、训练数据或其他数据文件。下文分别列出相关来源。
+
 ## GPT 白龙娘
 
 - 角色形象设计及参考图作者为 [ZipZipPipe](https://space.bilibili.com/4168597)。

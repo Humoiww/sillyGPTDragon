@@ -1,4 +1,5 @@
 ﻿Dragon.exe
+LICENSE
 NOTICE.md
 Training33\SOURCES.md
 Training33\jieba-license.txt
