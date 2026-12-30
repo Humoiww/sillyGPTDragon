@@ -12,6 +12,12 @@
 本次快照
 14 组扩展词库已启用。模糊音沿用程序默认设置，写法偏好由当前用户选择。未复制聊天、桌宠存档、截图、输入历史、个人学习库、Codex 账号或凭据。
 新机默认关闭联网二号位、主动观察、Codex 自主行为、自动活动和额度提醒。启用联网二号位后，符合条件的当前拼音会交给百度转换。要使用 Codex 功能需在新电脑单独安装、登录兼容的 Codex 客户端，屏幕观察和自主行为可在确认需要后自行开启。
+角色与素材署名
+阿巴龙是基于 ZipZipPipe 的 GPT 白龙娘形象制作的非商业桌宠二创。请保留署名，不得商用。
+原作《AI娘化》 https://www.pixiv.net/artworks/148186519
+作者说明 https://www.bilibili.com/video/BV1bARXBYEZz/
+角色素材、训练数据和第三方许可详见 Pet\NOTICE.md 与 Pet\Training33\SOURCES.md。
+
 仅用于个人迁移，各词库许可见 Pet\Lex27、Pet\Lex28、Pet\Lex24 和 Pet\Rime25。请勿将整包作为可自由分发的软件发布。
 官方安装器 https://github.com/rime/weasel/releases/tag/0.18.0
 SHA-256 F2EEBDC008DF4516A3392FB581885974A1AF4A66AEF8609BBDC9F7910B9943A8

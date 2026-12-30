@@ -2,6 +2,12 @@
 
 Windows 桌宠和龙窝拼音的 V36 Full 开发工程。包含实时 3D 龙娘、可互动的龙床、窗口动作、Codex 对话与自主行为、四川模糊音和本地语境选词。
 
+## 角色署名
+
+阿巴龙的形象参考了 **[ZipZipPipe](https://space.bilibili.com/4168597)** 创作的 GPT 白龙娘。原作见 [Pixiv《AI娘化》](https://www.pixiv.net/artworks/148186519)，二创说明见 [B 站《“亿万”身家的她们》](https://www.bilibili.com/video/BV1bARXBYEZz/) 的视频简介。
+
+本项目是非官方、非商业的桌宠二创。使用相关形象请保留作者署名和出处，不得商用。角色模型、动作图及第三方数据的来源与使用范围见[素材与第三方许可说明](NOTICE.md)。
+
 ## 从源码启动
 
 在 Windows 10/11 x64、.NET Framework 4.8 和 Windows PowerShell 5.1 下，建议克隆到较短的可写路径。编译桌宠不需要 Node.js、Blender 或 Visual Studio。
@@ -48,4 +54,4 @@ foreach ($file in 'aba-settings.json','Lex24.off') {
 
 ## 数据与许可
 
-仓库不包含个人学习数据库、聊天、运行日志、登录凭据、屏幕截图及原始人物参考图。请勿提交自己的运行数据。第三方素材与数据按各自条款使用，部分词库包含非商用及相同方式共享要求。详见 [Lex24](Lex24/README.md)、[Lex27](Lex27/SOURCES.md)、[Lex28](Lex28/SOURCES.md)、[语言模型](Rime25/octagram-source.md)。仓库公开不代表全部内容采用统一许可。
+仓库不包含个人学习数据库、聊天、运行日志、登录凭据、屏幕截图及原始人物参考图。请勿提交自己的运行数据。第三方素材与数据按各自条款使用，部分词库包含非商用及相同方式共享要求。详见 [Lex24](Lex24/README.md)、[Lex27](Lex27/SOURCES.md)、[Lex28](Lex28/SOURCES.md)、[语言模型](Rime25/octagram-source.md)。另见[本地训练资料](Training33/SOURCES.md)和[小狼毫 0.18.0 上游说明](https://github.com/rime/weasel/tree/0.18.0)。仓库公开不代表全部内容采用统一许可。

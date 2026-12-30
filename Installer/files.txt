@@ -1,4 +1,8 @@
 ﻿Dragon.exe
+NOTICE.md
+Training33\SOURCES.md
+Training33\jieba-license.txt
+Training33\ud-license.txt
 Den23\shell.bin
 Lex24\LICENSE
 Lex24\pinyin.dat
